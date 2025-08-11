@@ -1,0 +1,41 @@
+{
+  "name": "react-base-structure-cli",
+  "version": "0.1.0",
+  "type": "module",
+  "bin": {
+    "react-base-structure-cli": "./index.js"
+  },
+  "description": "CLI tool to scaffold a clean React project structure with organized src/ folders (components, context, hooks, pages, services, utils).",
+  "author": "Abderrahim",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/abderrahim-dj/react-base-structure-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/abderrahim-dj/react-base-structure-cli/issues"
+  },
+  "homepage": "https://github.com/abderrahim-dj/react-base-structure-cli#readme",
+  "keywords": [
+    "react",
+    "cli",
+    "scaffold",
+    "structure",
+    "vite"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "files": [
+    "index.js",
+    "LICENSE",
+    "README.md"
+  ],
+  "license": "GPL-3.0",
+  "preferGlobal": true,
+  "scripts": {
+    "cli": "node ./index.js"
+  }
+}

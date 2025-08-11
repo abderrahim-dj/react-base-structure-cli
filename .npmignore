@@ -1,0 +1,20 @@
+# Development files
+src/
+public/
+index.html
+vite.config.js
+eslint.config.js
+.env
+
+# Build artifacts
+*.tgz
+dist/
+node_modules/
+
+# Git files
+.git/
+.gitignore
+
+# Editor files
+.vscode/
+.idea/
